@@ -3,7 +3,7 @@
 ## 5th Release (v1.4) Design Resources
 
 ### Product Notes
-* [UX Notes]()
+* [Design Notes](https://github.com/cns-iu/humanatlas.io/wiki/Design-Notes-for-5th-Release-(v1.4))
 * [User Stories]()
 
 ### Content
