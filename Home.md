@@ -3,8 +3,8 @@
 ## 5th Release (v1.4) Design Resources
 
 ### Product Notes
-* [UX Notes](https://github.com/cns-iu/trust-ai/wiki/UX-Notes)
-* [User Stories](https://github.com/cns-iu/trust-ai/wiki/User-Stories)
+* [UX Notes]()
+* [User Stories]()
 
 ### Content
 * [Page - Frequently Asked Questions]()
