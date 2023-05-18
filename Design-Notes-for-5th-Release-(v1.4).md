@@ -15,7 +15,6 @@ These notes provide documentation about design updates for the CNS development t
 
 ### Carousel
 - Condensed down to three slides
-- New, finalized content in the second slide
 - New verbiage on buttons to make them more actionable
 
 ### Buttons to M3
