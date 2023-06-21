@@ -1,7 +1,12 @@
 # Welcome to the Human Reference Atlas Portal wiki!
 
-## Data Resources
+## Best Practices
+* Development Best Practices
 
+## Feature Requests
+* Feature Requests for 6th
+
+## Data Resources
 * [2D Functional Tissue Unit Illustration Data](https://docs.google.com/spreadsheets/d/1EvHMEc6a9_Dtmpr1D9uvAjl9LLOSvzfoP5Es-2zfF3E/edit#gid=1394462921)
 
 ## 5th Release (v1.4) Design Resources
